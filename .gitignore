@@ -1,0 +1,21 @@
+# Environment
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Logs
+logs/*.log
+
+# Database (contains user data — don't commit)
+database/*.db
+
+# Large raw datasets (keep out of git; store separately / via git-lfs if needed)
+data/*.csv
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
